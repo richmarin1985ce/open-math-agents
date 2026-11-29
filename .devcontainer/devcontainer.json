@@ -1,0 +1,9 @@
+{
+  "name": "Left to Solve",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "features": {
+    "ghcr.io/devcontainers/features/github-cli:1": {},
+    "ghcr.io/devcontainers/features/python:1": {}
+  },
+  "postCreateCommand": "bash tools/codespace-bootstrap.sh"
+}
